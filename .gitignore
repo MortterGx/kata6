@@ -1,0 +1,14 @@
+target/
+out/
+build/
+bin/
+*.class
+*.jar
+*.war
+*.log
+.idea/
+*.iml
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
