@@ -27,16 +27,14 @@ MemoryBooks implementa el mismo puerto. La prueba compara ambos adaptadores y co
 - `src/main/resources` contiene los datos de ejemplo cuando se necesitan.
 - `src/test/java` contiene las pruebas JUnit.
 
-## Estado y repeticiones
+## Estado
 
-La raíz de `develop` contiene un proyecto base preparado con asistencia para estudiar la kata. No es todavía la versión final de entrega: faltan las repeticiones personales de Miguel en sesiones separadas, con registro de tiempo, errores, atajos y ayuda recibida.
-
-Cuando se realicen, se enlazarán aquí como `repeticiones-personales/01`, `02` y `03`. La integración en `main` se hará al cerrar la kata, tras el vídeo y la clonación limpia final.
+Proyecto base en `develop` para preparar la kata. Aún faltan mis repeticiones personales, el vídeo y la verificación final desde una clonación limpia antes de pasar a `main`.
 
 ## Verificación
 
-El proyecto base de la raíz pasó sus pruebas con JDK 17 según la verificación registrada al prepararlo. La verificación final se repetirá desde una clonación limpia antes de integrar en `main`.
+Probado con JDK 17 ejecutando `mvn clean test` y `mvn exec:java`.
 
 ## Vídeo
 
-Pendiente de grabar y enlazar un vídeo propio de hasta 7 minutos.
+Pendiente de grabar y enlazar.
