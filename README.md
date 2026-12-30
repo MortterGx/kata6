@@ -1,42 +1,42 @@
-# kata6 de IS2: persistencia con SQLite
+# Kata 6 · Persistencia SQLite
 
-## Objetivo
-
-Persistir libros en SQLite mediante un puerto de repositorio, con adaptador en memoria para comparar y tests con base temporal.
-
-## Estado
-
-Estructura base inicial. La implementación se desarrollará en repeticiones personales guiadas, con commits durante cada sesión y vídeo de máximo 7 minutos enlazado al cerrar la kata.
+Consultar libros desde SQLite o memoria mediante el mismo puerto.
 
 ## Entorno
 
-- JDK 17
-- Maven
-- JUnit Jupiter 5.11.4
-- SQLite JDBC 3.54.1.0
+JDK 17 y Maven 3.9 o compatible. Abre `pom.xml` en IntelliJ IDEA y selecciona JDK 17.
 
-## Compilación y ejecución
+## Compilar y ejecutar
 
-```bash
-mvn test
+```powershell
+mvn clean test
 mvn exec:java
 ```
 
+La clase de entrada es `software.ulpgc.katas.Main`.
+
+## Ejecución
+`mvn exec:java` crea kata6.db a partir de schema.sql si no existe y consulta desde el año 2000.
+Para elegir fichero y año usa `mvn exec:java -Dexec.args="biblioteca.db 2010"`.
+SqliteBooks usa una consulta parametrizada y abre una base existente en modo lectura.
+MemoryBooks implementa el mismo puerto. La prueba compara ambos adaptadores y comprueba una base ausente.
+
 ## Estructura
 
-- `src/main/java/software/ulpgc`: código principal.
-- `src/main/resources`: recursos de ejemplo.
-- `src/test/java/software/ulpgc`: tests.
-- `src/test/resources`: datos de prueba.
+- `src/main/java` contiene `Book`, `BookReport`, `BookRepository`, `DatabaseSetup`, `Main`, `MemoryBooks`, `SqliteBooks`.
+- `src/main/resources` contiene los datos de ejemplo cuando se necesitan.
+- `src/test/java` contiene las pruebas JUnit.
 
 ## Repeticiones
 
-Pendientes de realizar en sesiones separadas y registrar con fecha, duración, errores, atajos y ayuda recibida.
+`repeticiones/01` y `repeticiones/02` son proyectos Maven independientes.
+La versión final está en la raíz. Las variantes se prepararon con asistencia.
+Para verificar una variante, entra en su carpeta y ejecuta `mvn clean test`.
 
 ## Verificación
 
-Pendiente de completar con salidas reales de `Main`, tests y clonación limpia final.
+La versión raíz pasó 2 pruebas con JDK 17. También se verificaron las dos variantes.
 
 ## Vídeo
 
-Pendiente de grabar, subir y enlazar.
+Pendiente de grabar y enlazar un vídeo propio de hasta 7 minutos.

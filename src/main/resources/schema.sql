@@ -1,0 +1,4 @@
+CREATE TABLE books (id INTEGER PRIMARY KEY, title TEXT NOT NULL, year INTEGER NOT NULL);
+INSERT INTO books VALUES (1, 'Dune', 1965);
+INSERT INTO books VALUES (2, 'La carretera', 2006);
+INSERT INTO books VALUES (3, 'Piranesi', 2020);
